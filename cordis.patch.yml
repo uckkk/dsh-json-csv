@@ -1,0 +1,4 @@
+# CSV 转换（dsh-json-csv）bundle patch：作为 profile 的一层 patch，插入本插件的加载行。
+- insert:
+    - id: json-csv
+      name: 'dsh-json-csv'
